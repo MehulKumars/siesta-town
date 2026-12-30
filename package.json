@@ -19,13 +19,13 @@
     "node": ">=24.0.0"
   },
   "dependencies": {
-    "@devvit/analytics": "0.15.3",
-    "@devvit/start": "0.15.3",
-    "@devvit/web": "0.15.3",
+    "@devvit/analytics": "0.15.9",
+    "@devvit/start": "0.15.9",
+    "@devvit/web": "0.15.9",
     "@fontsource/shantell-sans": "^5.3.0",
     "@hono/node-server": "2.1.6",
-    "devvit": "0.15.3",
-    "hono": "4.13.17",
+    "devvit": "0.15.9",
+    "hono": "4.13.26",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "three": "^0.170.0"
@@ -38,14 +38,24 @@
     "@types/react-dom": "19.3.0",
     "@types/three": "^0.170.0",
     "@vitejs/plugin-react": "6.3.0",
-    "eslint": "10.14.0",
+    "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
     "eslint-plugin-react-refresh": "0.5.7",
     "globals": "17.14.0",
     "prettier": "3.9.10",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.2",
+    "typescript-eslint": "8.77.0",
     "vite": "8.3.7"
+  },
+  "overrides": {
+    "@devvit/cli": {
+      "jsdom": {
+        "parse5": "8.1.1"
+      },
+      "inquirer": {
+        "tmp": "0.2.7"
+      }
+    }
   }
 }
